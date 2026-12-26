@@ -1,17 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="308" viewBox="0 0 1200 308" role="img" aria-labelledby="title">
   <title id="title">Jorus Junio — Full-Stack Engineer</title>
   <defs>
-    <linearGradient id="horizontal">
-      <stop/><stop offset=".04" stop-color="#888"/><stop offset=".12" stop-color="white"/>
-      <stop offset=".86" stop-color="white"/><stop offset=".95" stop-color="#888"/><stop offset="1"/>
-    </linearGradient>
-    <linearGradient id="vertical" x2="0" y2="1">
-      <stop/><stop offset=".05" stop-color="#141414"/><stop offset=".16" stop-color="#999"/><stop offset=".28" stop-color="#eee"/><stop offset=".36" stop-color="white"/>
-      <stop offset=".64" stop-color="white"/><stop offset=".72" stop-color="#eee"/><stop offset=".84" stop-color="#999"/><stop offset=".95" stop-color="#141414"/><stop offset="1"/>
-    </linearGradient>
-    <mask id="sides"><rect width="1200" height="308" fill="url(#horizontal)"/></mask>
+    <radialGradient id="feather">
+      <stop stop-color="white"/>
+      <stop offset=".22" stop-color="#f8f8f8"/>
+      <stop offset=".42" stop-color="#cecece"/>
+      <stop offset=".62" stop-color="#777"/>
+      <stop offset=".8" stop-color="#272727"/>
+      <stop offset=".94" stop-color="#030303"/>
+      <stop offset="1"/>
+    </radialGradient>
     <mask id="edges" maskUnits="userSpaceOnUse" x="0" y="0" width="1200" height="308">
-      <rect width="1200" height="308" fill="url(#vertical)" mask="url(#sides)"/>
+      <ellipse cx="736" cy="154" rx="464" ry="154" fill="url(#feather)"/>
     </mask>
     <radialGradient id="light" cx="79%" cy="72%" r="64%">
       <stop stop-color="#507e68"/><stop offset=".4" stop-color="#233d33"/><stop offset="1" stop-color="#101512"/>
