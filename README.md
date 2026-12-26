@@ -14,7 +14,7 @@ My recent projects help people compare homes, track food orders, and check in at
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="./toolkit-light.svg">
-  <img src="./toolkit.svg" alt="TypeScript, React, Next.js, Astro, Tailwind CSS, PostgreSQL, Supabase, Git, Codex, Claude Code">
+  <img src="./toolkit-sage.svg" alt="TypeScript, React, Next.js, Astro, Tailwind CSS, PostgreSQL, Supabase, Git, Codex, Claude Code">
 </picture>
 
 ## Certifications &amp; courses
