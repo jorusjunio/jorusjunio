@@ -13,10 +13,10 @@ My recent projects help people compare homes, track food orders, and check in at
 ## Technologies & tools
 
 <picture>
-  <source media="(max-width: 800px) and (prefers-color-scheme: light)" srcset="./toolkit-light.svg">
-  <source media="(max-width: 800px)" srcset="./toolkit-sage.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./wide-light.svg">
-  <img width="100%" src="./wide-sage.svg" alt="TypeScript, React, Next.js, Astro, Tailwind CSS, PostgreSQL, Supabase, Git, Codex, Claude Code">
+  <source media="(max-width: 800px) and (prefers-color-scheme: light)" srcset="./stack-toolkit-light.svg">
+  <source media="(max-width: 800px)" srcset="./stack-toolkit-sage.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./stack-wide-light.svg">
+  <img width="100%" src="./stack-wide-sage.svg" alt="TypeScript, React, Next.js, Astro, Tailwind CSS, PostgreSQL, Supabase, Git, GitHub, Vercel, Figma, Codex, Claude Code">
 </picture>
 
 ## Certifications &amp; courses
