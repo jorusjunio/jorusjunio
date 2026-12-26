@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 236" width="1000" height="236" role="img" aria-labelledby="name">
+  <title id="name">Jorus Junio — Full-Stack Engineer</title>
+  <defs>
+    <radialGradient id="light" cx="82%" cy="92%" r="70%">
+      <stop stop-color="#345746"/><stop offset=".55" stop-color="#1c3028"/><stop offset="1" stop-color="#101311"/>
+    </radialGradient>
+    <linearGradient id="sage" x2=".5" y2="1">
+      <stop stop-color="#f2f0e8"/><stop offset="1" stop-color="#a8c7ae"/>
+    </linearGradient>
+    <path id="mark" d="M825 335C825 315 804 304 786 318L666 420C658 428 656 436 656 448V600C656 612 661 621 672 630L725 685C748 708 745 741 721 763L635 848C620 864 596 854 596 832V648C596 633 584 622 569 622H422C407 622 396 634 396 649V694C396 805 486 895 582 895H657C742 895 825 813 825 712Z"/>
+    <clipPath id="frame"><rect width="1000" height="236" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1000" height="236" fill="url(#light)"/>
+    <g fill="none" stroke="#a8c7ae" stroke-opacity=".18">
+      <ellipse cx="839" cy="118" rx="102" ry="100" transform="rotate(-15 839 118)"/>
+      <ellipse cx="839" cy="118" rx="117" ry="107" transform="rotate(-17 839 118)"/>
+      <ellipse cx="839" cy="118" rx="132" ry="114" transform="rotate(-19 839 118)"/>
+      <ellipse cx="839" cy="118" rx="147" ry="121" transform="rotate(-21 839 118)"/>
+      <ellipse cx="839" cy="118" rx="162" ry="128" transform="rotate(-23 839 118)"/>
+      <ellipse cx="839" cy="118" rx="177" ry="135" transform="rotate(-25 839 118)"/>
+      <ellipse cx="839" cy="118" rx="192" ry="142" transform="rotate(-27 839 118)"/>
+      <ellipse cx="839" cy="118" rx="207" ry="149" transform="rotate(-29 839 118)"/>
+      <ellipse cx="839" cy="118" rx="222" ry="156" transform="rotate(-31 839 118)"/>
+      <ellipse cx="839" cy="118" rx="237" ry="163" transform="rotate(-33 839 118)"/>
+      <ellipse cx="839" cy="118" rx="252" ry="170" transform="rotate(-35 839 118)"/>
+      <ellipse cx="839" cy="118" rx="267" ry="177" transform="rotate(-37 839 118)"/>
+      <ellipse cx="839" cy="118" rx="282" ry="184" transform="rotate(-39 839 118)"/>
+      <ellipse cx="839" cy="118" rx="297" ry="191" transform="rotate(-41 839 118)"/>
+      <ellipse cx="839" cy="118" rx="312" ry="198" transform="rotate(-43 839 118)"/>
+      <ellipse cx="839" cy="118" rx="327" ry="205" transform="rotate(-45 839 118)"/>
+    </g>
+    <use href="#mark" transform="translate(690 -30) scale(.245)" fill="url(#sage)"/>
+    <g font-family="Arial, Helvetica, sans-serif">
+      <text x="49" y="118" font-size="84" font-weight="700" letter-spacing="-4" fill="#f2f0e8">Jorus Junio<tspan fill="#a8c7ae">.</tspan></text>
+      <text x="54" y="170" font-size="30" fill="#b4cfbb">Full-Stack Engineer</text>
+    </g>
+  </g>
+</svg>
