@@ -5,9 +5,11 @@
   </picture>
 </a>
 
-I build property directories, online ordering systems, and internal tools. My work spans responsive interfaces, API design, and relational databases.
+**I build web applications for everyday business operations.**
 
-[**Portfolio**](https://jorus.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/jorus-junio-079a89409/) · [Project inquiries](https://jorus.vercel.app/#contact)
+Recent work includes a property directory, an ordering platform, and a visitor tracking system.
+
+<a href="https://jorus.vercel.app/"><img src="./portfolio.svg" alt="Portfolio"></a> &nbsp; <a href="https://www.linkedin.com/in/jorus-junio-079a89409/"><img src="./linkedin.svg" alt="LinkedIn"></a> &nbsp; <a href="https://jorus.vercel.app/#contact"><img src="./contact.svg" alt="Start a project"></a>
 
 ## Selected projects
 
