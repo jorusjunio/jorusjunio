@@ -8,17 +8,7 @@
 **I build web apps that make everyday tasks easier.**<br>
 My recent projects help people compare homes, track food orders, and check in at the library.
 
-<a href="https://jorus.vercel.app/"><img src="./portfolio.svg" alt="Portfolio"></a> &nbsp; <a href="https://www.linkedin.com/in/jorus-junio-079a89409/"><img src="./linkedin.svg" alt="LinkedIn"></a> &nbsp; <a href="https://jorus.vercel.app/#contact"><img src="./contact.svg" alt="Start a project"></a>
-
-## Selected projects
-
-<a href="https://dmcihomescondoresidences.com/"><picture><source media="(max-width: 640px)" srcset="./projects/mobile.webp"><img src="./projects/dmci.webp" width="100%" alt="DMCI Homes Residences — Find and compare properties by location. Visit client site"></picture></a>
-
-<p align="center">
-  <a href="https://github.com/jorusjunio/Kanto-Burger-Co"><img src="./projects/kanto.webp" width="272" alt="Kanto Burger Co. — Online ordering with live tracking. View source code"></a> &nbsp;
-  <a href="https://github.com/jorusjunio/Neu-Library-System"><img src="./projects/neu.webp" width="272" alt="NEU Library — Visitor check-in and daily reports. View source code"></a> &nbsp;
-  <a href="https://github.com/jorusjunio/Customer-Management-System"><img src="./projects/cms.webp" width="272" alt="Customer Management — Search and update customer records. View source code"></a>
-</p>
+<a href="https://jorus.vercel.app/#projects"><img src="./portfolio.svg" alt="Portfolio"></a> &nbsp; <a href="https://www.linkedin.com/in/jorus-junio-079a89409/"><img src="./linkedin.svg" alt="LinkedIn"></a> &nbsp; <a href="https://jorus.vercel.app/#contact"><img src="./contact.svg" alt="Start a project"></a>
 
 ## Technologies & tools
 
