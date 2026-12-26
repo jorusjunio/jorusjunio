@@ -5,9 +5,8 @@
   </picture>
 </a>
 
-**I build web applications for everyday business operations.**
-
-Recent work includes a property directory, an ordering platform, and a visitor tracking system.
+**I build web apps that make everyday tasks easier.**<br>
+My recent projects help people compare homes, track food orders, and check in at the library.
 
 <a href="https://jorus.vercel.app/"><img src="./portfolio.svg" alt="Portfolio"></a> &nbsp; <a href="https://www.linkedin.com/in/jorus-junio-079a89409/"><img src="./linkedin.svg" alt="LinkedIn"></a> &nbsp; <a href="https://jorus.vercel.app/#contact"><img src="./contact.svg" alt="Start a project"></a>
 
