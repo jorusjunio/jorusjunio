@@ -1,4 +1,9 @@
-[![Jorus Junio — Full-Stack Engineer](./header.svg)](https://jorus.vercel.app/)
+<a href="https://jorus.vercel.app/">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="./header-light.svg">
+    <img src="./header.svg" alt="Jorus Junio — Full-Stack Engineer" width="100%">
+  </picture>
+</a>
 
 I build property directories, online ordering systems, and internal tools. My work spans responsive interfaces, API design, and relational databases.
 

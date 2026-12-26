@@ -1,8 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="308" viewBox="0 0 1200 308" role="img" aria-labelledby="title">
   <title id="title">Jorus Junio — Full-Stack Engineer</title>
   <defs>
-    <clipPath id="frame"><rect width="1200" height="308" rx="26"/></clipPath>
-    <radialGradient id="light" cx="79%" cy="95%" r="64%">
+    <linearGradient id="horizontal">
+      <stop/><stop offset=".04" stop-color="#888"/><stop offset=".12" stop-color="white"/>
+      <stop offset=".86" stop-color="white"/><stop offset=".95" stop-color="#888"/><stop offset="1"/>
+    </linearGradient>
+    <linearGradient id="vertical" x2="0" y2="1">
+      <stop/><stop offset=".05" stop-color="#141414"/><stop offset=".16" stop-color="#999"/><stop offset=".28" stop-color="#eee"/><stop offset=".36" stop-color="white"/>
+      <stop offset=".64" stop-color="white"/><stop offset=".72" stop-color="#eee"/><stop offset=".84" stop-color="#999"/><stop offset=".95" stop-color="#141414"/><stop offset="1"/>
+    </linearGradient>
+    <mask id="sides"><rect width="1200" height="308" fill="url(#horizontal)"/></mask>
+    <mask id="edges" maskUnits="userSpaceOnUse" x="0" y="0" width="1200" height="308">
+      <rect width="1200" height="308" fill="url(#vertical)" mask="url(#sides)"/>
+    </mask>
+    <radialGradient id="light" cx="79%" cy="72%" r="64%">
       <stop stop-color="#507e68"/><stop offset=".4" stop-color="#233d33"/><stop offset="1" stop-color="#101512"/>
     </radialGradient>
     <linearGradient id="silk" x1="0" y1="0" x2=".36" y2=".93">
@@ -16,11 +27,17 @@
       <stop stop-color="#ffffef"/><stop offset="1" stop-color="#bbd9bd"/>
     </linearGradient>
     <filter id="grain" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
-      <feTurbulence type="fractalNoise" baseFrequency=".78" numOctaves="3" stitchTiles="stitch"/>
+      <feTurbulence type="fractalNoise" baseFrequency=".55" numOctaves="2" stitchTiles="stitch"/>
       <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncR type="linear" slope="2.5" intercept="-.75"/>
+        <feFuncG type="linear" slope="2.5" intercept="-.75"/>
+        <feFuncB type="linear" slope="2.5" intercept="-.75"/>
+        <feFuncA type="linear" slope="0" intercept="1"/>
+      </feComponentTransfer>
     </filter>
   </defs>
-  <g clip-path="url(#frame)">
+  <g mask="url(#edges)">
     <rect width="1200" height="308" fill="url(#light)"/>
     <g transform="translate(-68 -18) rotate(-24 850 150)">
       <path d="M0-500H1600V120C1210 30 941 312 440 144L0 0Z" fill="#0d1714" opacity=".8"/>
@@ -28,7 +45,9 @@
       <path d="M380 490C890 36 1170 389 1510 16V600H380Z" fill="#0e1b17" opacity=".63"/>
     </g>
     <rect width="1200" height="308" fill="url(#fade)"/>
-    <rect width="1200" height="308" filter="url(#grain)" opacity=".085"/>
+    <rect width="1200" height="308" filter="url(#grain)" opacity=".24" style="mix-blend-mode:soft-light"/>
+  </g>
+  <g>
     <path transform="translate(832 -6) scale(.264)" fill="url(#mint)" d="M825 335C825 315 804 304 786 318L666 420C658 428 656 436 656 448V600C656 612 661 621 672 630L725 685C748 708 745 741 721 763L635 848C620 864 596 854 596 832V648C596 633 584 622 569 622H422C407 622 396 634 396 649V694C396 805 486 895 582 895H657C742 895 825 813 825 712Z"/>
     <g font-family="Arial, Helvetica, sans-serif">
       <text x="65" y="158" font-size="105" font-weight="700" letter-spacing="-6" fill="#f5f4eb">Jorus Junio<tspan fill="#b6d2b9">.</tspan></text>
