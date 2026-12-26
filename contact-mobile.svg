@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="108" height="32" viewBox="0 0 108 32">
+  <title>Start a project</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes breathe { 0%, 50%, 100% { stroke: #38483e; } 75% { stroke: #96bda2; } }
+      rect { animation: breathe 5s ease-in-out infinite; }
+    }
+  </style>
+  <rect x=".5" y=".5" width="107" height="31" rx="16" fill="#161e1b" stroke="#38483e"/>
+  <text x="48" text-anchor="middle" y="19.6" fill="#dee8df" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="bold">Start a project</text>
+  <path d="M91 19l6-6m-6 0h6v6" fill="none" stroke="#aac8b2" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

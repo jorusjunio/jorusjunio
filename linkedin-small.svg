@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="66" height="29" viewBox="0 0 66 29">
+  <title>LinkedIn</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      @keyframes drift { 0%, 34%, 60%, 100% { transform: translate(0,0); } 46% { transform: translate(2px,-2px); } }
+      path { animation: drift 5s ease-in-out infinite; }
+    }
+  </style>
+  <rect x=".5" y=".5" width="65" height="28" rx="14.5" fill="#161e1b" stroke="#38483e"/>
+  <text x="27" text-anchor="middle" y="18.1" fill="#dee8df" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="bold">LinkedIn</text>
+  <path d="M52 17.5l6-6m-6 0h6v6" fill="none" stroke="#aac8b2" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

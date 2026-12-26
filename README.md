@@ -8,7 +8,7 @@
 **I build web apps that make everyday tasks easier.**<br>
 My recent projects help people compare homes, track food orders, and check in at the library.
 
-<a href="https://jorus.vercel.app/#projects"><img src="./portfolio.svg" alt="Portfolio"></a> &nbsp; <a href="https://www.linkedin.com/in/jorus-junio-079a89409/"><img src="./linkedin.svg" alt="LinkedIn"></a> &nbsp; <a href="https://jorus.vercel.app/#contact"><img src="./contact.svg" alt="Start a project"></a>
+<a href="https://jorus.vercel.app/#projects"><picture><source media="(max-width: 359px)" srcset="./portfolio-small.svg"><source media="(max-width: 460px)" srcset="./portfolio-mobile.svg"><img src="./portfolio.svg" alt="Portfolio"></picture></a> <a href="https://www.linkedin.com/in/jorus-junio-079a89409/"><picture><source media="(max-width: 359px)" srcset="./linkedin-small.svg"><source media="(max-width: 460px)" srcset="./linkedin-mobile.svg"><img src="./linkedin.svg" alt="LinkedIn"></picture></a> <a href="https://jorus.vercel.app/#contact"><picture><source media="(max-width: 359px)" srcset="./contact-small.svg"><source media="(max-width: 460px)" srcset="./contact-mobile.svg"><img src="./contact.svg" alt="Start a project"></picture></a>
 
 ## Technologies & tools
 
