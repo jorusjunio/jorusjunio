@@ -12,12 +12,13 @@ My recent projects help people compare homes, track food orders, and check in at
 
 ## Selected projects
 
-| Project | What I built | Stack |
-| :--- | :--- | :--- |
-| [DMCI Homes Residences](https://dmcihomescondoresidences.com/) | A client website for comparing residences by location and exploring individual properties. | Astro, TypeScript, Tailwind CSS |
-| [Kanto Burger Co.](https://github.com/jorusjunio/Kanto-Burger-Co) | Online ordering with real-time status updates and a store dashboard for tracking sales. | Next.js, Prisma, Pusher |
-| [NEU Library](https://github.com/jorusjunio/Neu-Library-System) | A visitor kiosk and reporting dashboard with CSV and PDF exports. | Next.js, Prisma, Neon |
-| [Customer Management](https://github.com/jorusjunio/Customer-Management-System) | A searchable workspace for maintaining customer records. | React, Vite, Supabase |
+<a href="https://dmcihomescondoresidences.com/"><picture><source media="(max-width: 640px)" srcset="./projects/mobile.webp"><img src="./projects/dmci.webp" width="100%" alt="DMCI Homes Residences — Find and compare properties by location. Visit client site"></picture></a>
+
+<p align="center">
+  <a href="https://github.com/jorusjunio/Kanto-Burger-Co"><img src="./projects/kanto.webp" width="272" alt="Kanto Burger Co. — Online ordering with live tracking. View source code"></a> &nbsp;
+  <a href="https://github.com/jorusjunio/Neu-Library-System"><img src="./projects/neu.webp" width="272" alt="NEU Library — Visitor check-in and daily reports. View source code"></a> &nbsp;
+  <a href="https://github.com/jorusjunio/Customer-Management-System"><img src="./projects/cms.webp" width="272" alt="Customer Management — Search and update customer records. View source code"></a>
+</p>
 
 ## Technologies & tools
 
